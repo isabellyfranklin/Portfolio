@@ -51,7 +51,7 @@ export function Certificates() {
           <CertificateCard
             className={style.borderSantander}
             year={2026}
-            name="Bootcamp com AI React"
+            name="Bootcamp com React"
             school="Santander"
             certificateUrl=""
           />
