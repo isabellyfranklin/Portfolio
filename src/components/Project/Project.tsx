@@ -4,6 +4,24 @@ import style from "./Projects.module.css";
 
 const projects = [
   {
+    title: "Tech Store",
+    description:
+      "Loja de tecnologia criada no Figma e desenvolvida com React, TypeScript e SCSS, consumindo a API DummyJSON. Responsiva para desktop e mobile.",
+    tags: ["REACT", "TYPESCRIPT", "SCSS"],
+    repoUrl: "https://github.com/isabellyfranklin/tech-store",
+    demoUrl: "https://isabellyfranklin.github.io/tech-store/",
+    previewColor: "#1a1018",
+  },
+  {
+    title: "Doces Encanto",
+    description: 
+      "Site estático de confeitaria, moderno e responsivo, desenvolvido com React e TypeScript com foco em treinar props, componentização, children, layout responsivo e fidelidade a um design do Figma.",
+    tags: ["REACT", "TYPESCRIPT"],
+    repoUrl: "https://github.com/isabellyfranklin/Cake-Shop",
+    demoUrl: "https://isabellyfranklin.github.io/Cake-Shop/",
+    previewColor: "#1a1018",
+  },
+  {
     title: "App de Filmes",
     description:
       "Site que exibe os filmes mais populares do momento, consumindo dados da API do TMDB (The Movie Database).",
